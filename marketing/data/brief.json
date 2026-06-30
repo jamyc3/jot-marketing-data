@@ -1,0 +1,83 @@
+{
+  "date": "2026-06-30",
+  "downloads": {
+    "total": 242,
+    "delta": 2,
+    "avg7": 5,
+    "goal": 100
+  },
+  "creative": {
+    "concept": "Q2 close — builder transparency card: '242 downloads. 75 days. 30 releases. $0 raised. 1 builder.' The red 242 is the scroll-stopper on a Monday morning; the sparse secondary stats tell a complete builder story in one scan.",
+    "cards": [
+      {
+        "file": "marketing/data/creative/2026-06-30/q2-builder-stats.svg",
+        "title": "Q2 in numbers: 242 downloads, 75 days, 30 releases, $0 raised",
+        "use": "Primary visual for all channels today. Export as 1080×1080 PNG."
+      }
+    ],
+    "carousel": [],
+    "storyboard": {
+      "title": "Planning Q3 — dictate your goals into Notion on a Monday",
+      "duration_s": 16,
+      "use": "Instagram Reel / X video / GIF — Q3 planning hook; timely Monday morning angle on last day of Q2",
+      "shots": [
+        {"t": "0–2s", "visual": "Notion open, Q3 Goals page blank, cursor blinking", "overlay": "New quarter."},
+        {"t": "2–5s", "visual": "⌥ Space pressed; pill appears pulsing", "overlay": "One hotkey."},
+        {"t": "5–13s", "visual": "User speaks 3 Q3 goals; text fills Notion", "overlay": "Speak."},
+        {"t": "13–15s", "visual": "Clean goals list in Notion; pill vanished", "overlay": "Q3 locked in."},
+        {"t": "15–16s", "visual": "Wide Mac desktop; jot-transcribe.com watermark", "overlay": "Free. On-device."}
+      ]
+    }
+  },
+  "drafts": [
+    {
+      "channel": "linkedin",
+      "text": "Q2 closes today.\n\n75 days. 30 releases. 242 downloads. $0 raised. 1 builder.\n\nI shipped Jot — free, on-device Mac dictation — from zero with no funding, no App Store, no press. Press a hotkey, speak, text at your cursor. On the Neural Engine. Nothing leaves your Mac.\n\nHow did your Q2 ship?\n\n#macOS #indiedev #buildinpublic",
+      "utm_url": "https://jot-transcribe.com/?utm_source=linkedin&utm_medium=social&utm_campaign=daily-2026-06-30",
+      "publish_window_pt": "7:00–8:30am PT",
+      "recommended": true,
+      "note": "Attach q2-builder-stats.svg (export as 1080×1080 PNG). Link in FIRST COMMENT — not post body. Monday + last day of Q2 is strongest moment in campaign — post at 7am PT."
+    },
+    {
+      "channel": "x",
+      "text": "Q2 closes today. 75 days. 30 releases. 242 downloads. $0 raised. 1 builder.\n\nJot: press a hotkey, speak, text at cursor. Free. On-device. Open source.",
+      "utm_url": "https://jot-transcribe.com/?utm_source=x&utm_medium=social&utm_campaign=daily-2026-06-30",
+      "publish_window_pt": "6:30–9:00am PT",
+      "recommended": true,
+      "note": "Attach q2-builder-stats.svg. No link in post — utm in first reply. ~153 chars."
+    },
+    {
+      "channel": "reddit",
+      "text": "Q2 is done: 75 days, 30 releases, 242 downloads building a free on-device Mac dictation app (I built it)\n\nToday is the last day of Q2 2026. Here's what happened:\n\n75 days since v1.0 launched (April 16). 30 releases — roughly one every 2.5 days. 242 downloads. $0 raised. 1 builder.\n\nJot is free, open-source Mac dictation that transcribes entirely on-device on the Apple Neural Engine. Press a hotkey, speak, and the text lands wherever your cursor is — Slack, email, your IDE, anywhere. No window-switching. No cloud. No subscription. Nothing leaves your Mac.\n\nI shipped it with no funding, no App Store listing, no press coverage. Just direct downloads and word of mouth.\n\nWhat went into 30 releases: AI rewrite with voice instruction, 11-language support, custom vocabulary with acoustic rescoring, Apple Intelligence as the default AI provider on macOS 26, Ask Jot in-app chatbot, Sparkle auto-update, Sony flavor (corporate distribution).\n\nNext quarter: I'm opening it to the App Store and focusing on reducing the setup friction for non-technical users.\n\nIf you've tried it — I'd love to know what you think. Disclosure: I built this.\n\nLink in comments.",
+      "utm_url": "https://jot-transcribe.com/?utm_source=reddit&utm_medium=social&utm_campaign=daily-2026-06-30",
+      "publish_window_pt": "6:00–8:00am PT",
+      "recommended": false,
+      "note": "Post to r/macapps. recommended:false — last true June 27 (3 days ago); earliest July 1. SUGGESTION: Hold for July 1 and reframe as 'Q2 wrapped up yesterday'."
+    },
+    {
+      "channel": "instagram",
+      "text": "Q2 closes today.\n\n75 days. 30 releases. 242 downloads. $0 raised.\n\nFree Mac dictation: hotkey → speak → text at cursor. On-device. Open source.\n\nLink in bio.\n\n#macOS #indiedev #buildinpublic #dictation #voicetotext #speechtotext #macapps #solodev",
+      "utm_url": "https://jot-transcribe.com/?utm_source=instagram&utm_medium=social&utm_campaign=daily-2026-06-30",
+      "publish_window_pt": "11am–1pm PT",
+      "recommended": false,
+      "visual": "marketing/data/creative/2026-06-30/q2-builder-stats.svg",
+      "note": "recommended:false — last true June 29 (1 day ago); earliest July 2."
+    }
+  ],
+  "opportunities": [
+    {
+      "url": "https://medium.com/@ryanshrott/best-mac-dictation-apps-in-2026-dictaflow-wispr-flow-superwhisper-and-apple-dictation-compared-11911c671817",
+      "title": "Best Mac Dictation Apps in 2026 — Ryan Shrott (Medium)",
+      "why": "Resurfaced today; Jot absent; Medium comments rank well",
+      "suggested_reply": "Great breakdown. One worth adding: Jot (jot-transcribe.com) — free, open-source, fully on-device on the Apple Neural Engine. Hotkey → speak → text at cursor. 11 languages, custom vocabulary, AI rewrite. Just wrapped Q2 with 242 downloads and 0 paid ads. I built it. (Disclosure: developer.)"
+    },
+    {
+      "url": "https://spokenly.app/blog/speech-to-text-mac",
+      "title": "Speech to Text on Mac: 9 Best Apps Tested in 2026 — Spokenly",
+      "why": "Competitor blog, Jot absent, if comments enabled",
+      "suggested_reply": "One worth adding: Jot (jot-transcribe.com) — free, open-source Mac dictation on the Apple Neural Engine. Hotkey → speak → text at cursor. No subscription, no cloud. 11 languages. I built it. (Disclosure: developer.)"
+    }
+  ],
+  "outreach": [],
+  "notes": "Total downloads 242 (+2 from June 29's 240; avg7=5/day). Today is last day of Q2 2026 — 75 days since v1.0 April 16. iTunes API 403 (18th consecutive day); appstore.json date updated, values preserved. Outreach window opens July 1 — priority: machow2.com, speakmac.app, Resonant, BuildBetter AI. Reddit recommended:false (earliest July 1 — hold Q2 post for then). Instagram recommended:false (earliest July 2). New competitor: FreeFlow (github.com/zachlatta/freeflow) appeared in searches for first time. Jot absent from all roundups."
+}
